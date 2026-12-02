@@ -1,0 +1,175 @@
+.site-header {
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+  padding: 1.3rem 6vw;
+}
+
+.brand {
+  color: var(--accent-dark);
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.4rem;
+}
+
+.section-nav a {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.section-nav a:hover,
+.section-nav a.active {
+  color: var(--accent-dark);
+}
+
+.header-account {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: flex-end;
+}
+
+.header-account a,
+.header-account span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.header-account .header-account-button {
+  align-items: center;
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 0.9rem;
+  font-weight: 700;
+  justify-content: center;
+  line-height: 1.4;
+  padding: 0.55rem 0.9rem;
+  text-decoration: none;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.header-account .header-account-button:hover {
+  border-color: var(--accent-dark);
+  color: var(--accent-dark);
+}
+
+.header-account .header-account-button-primary {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: white;
+}
+
+.header-account .header-account-button-primary:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+.header-account .header-account-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.nav-chefs {
+  align-items: center;
+  display: inline-flex;
+}
+
+.chef-icon {
+  display: block;
+}
+
+.page-shell {
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 5rem 6vw;
+}
+
+.intro {
+  max-width: 680px;
+  padding-bottom: 3.5rem;
+}
+
+.intro > p:last-child {
+  color: var(--muted);
+  font-size: 1.1rem;
+  margin: 1.2rem 0 0;
+}
+
+.compact-intro {
+  padding-bottom: 2.5rem;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin: 0 0 0.7rem;
+  text-transform: uppercase;
+}
+
+.back-link {
+  color: var(--accent-dark);
+  display: inline-block;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.section-heading {
+  align-items: end;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.7rem;
+}
+
+.section-heading-actions {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+}
+
+.result-count {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 800px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .page-shell {
+    padding-top: 3.5rem;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .section-heading-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

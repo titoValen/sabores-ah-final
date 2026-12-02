@@ -1,0 +1,35 @@
+.section-grid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(5, 1fr);
+  margin-bottom: 6rem;
+}
+
+.section-link {
+  align-items: center;
+  border-bottom: 1px solid var(--ink);
+  display: flex;
+  font-weight: 700;
+  justify-content: space-between;
+  padding: 1rem 0;
+  transition:
+    color 180ms ease,
+    padding 180ms ease;
+}
+
+.section-link:hover {
+  color: var(--accent);
+  padding-left: 0.4rem;
+}
+
+@media (max-width: 800px) {
+  .section-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .section-grid {
+    grid-template-columns: 1fr;
+  }
+}

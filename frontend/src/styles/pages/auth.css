@@ -1,0 +1,21 @@
+.auth-form {
+  display: grid;
+  gap: 1.2rem;
+  max-width: 520px;
+}
+
+.auth-switch {
+  color: var(--muted);
+  margin: 0;
+}
+
+.auth-hint {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.auth-switch a {
+  color: var(--accent-dark);
+  font-weight: 700;
+}

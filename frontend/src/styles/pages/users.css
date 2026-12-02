@@ -1,0 +1,68 @@
+.users-message {
+  background: var(--card);
+  border-left: 4px solid var(--accent);
+  margin-bottom: 1rem;
+  padding: 0.9rem 1rem;
+}
+
+.users-table-wrap {
+  background: var(--card);
+  box-shadow: var(--shadow);
+  overflow-x: auto;
+}
+
+.users-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.users-table th,
+.users-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 1rem;
+  text-align: left;
+}
+
+.users-table th {
+  color: var(--muted);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.users-table select {
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--ink);
+  padding: 0.55rem;
+}
+
+.role-badge {
+  border-radius: 999px;
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  text-transform: uppercase;
+}
+
+.role-user {
+  background: #e8eee9;
+}
+
+.role-admin {
+  background: #f4dfd7;
+  color: var(--accent-dark);
+}
+
+.role-superadmin {
+  background: #e0d8ef;
+  color: #5d467c;
+}
+
+@media (max-width: 520px) {
+  .users-table th,
+  .users-table td {
+    padding: 0.75rem 0.6rem;
+  }
+}

@@ -1,0 +1,113 @@
+.chef-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.chef-card {
+  background: var(--card);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.chef-card img {
+  aspect-ratio: 1 / 1;
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+.chef-card-content {
+  padding: 1.4rem;
+}
+
+.chef-card-content h3 {
+  margin-bottom: 0.6rem;
+}
+
+.chef-card-content p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.dish-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.dish-card {
+  background: var(--card);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.dish-card img {
+  aspect-ratio: 4 / 3;
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+.dish-card-content {
+  padding: 1.4rem;
+}
+
+.dish-section {
+  color: var(--accent);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin: 0 0 0.5rem;
+  text-transform: uppercase;
+}
+
+.dish-card-content > p:not(.dish-section) {
+  color: var(--muted);
+  margin: 0;
+}
+
+.dish-footer {
+  align-items: center;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.3rem;
+  padding-top: 1rem;
+}
+
+.dish-footer strong {
+  color: var(--accent-dark);
+  font-size: 1.25rem;
+}
+
+.dish-card-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.dish-card-links a {
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.empty-state {
+  border: 1px dashed var(--line);
+  color: var(--muted);
+  padding: 2rem;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .chef-grid,
+  .dish-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .chef-grid,
+  .dish-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,70 @@
+.dish-detail {
+  background: var(--card);
+  box-shadow: var(--shadow);
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+}
+
+.dish-detail > img {
+  height: 100%;
+  min-height: 460px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.dish-detail-content {
+  align-self: center;
+  padding: 4rem;
+}
+
+.dish-detail-content h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.detail-description {
+  color: var(--muted);
+  font-size: 1.1rem;
+  margin: 1.5rem 0;
+}
+
+.detail-price {
+  color: var(--accent-dark);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.vegetarian {
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.dish-chef {
+  color: var(--muted);
+}
+
+.dish-chef a {
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.dish-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 800px) {
+  .dish-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .dish-detail > img {
+    min-height: 300px;
+  }
+
+  .dish-detail-content {
+    padding: 2rem;
+  }
+}

@@ -1,0 +1,47 @@
+.chef-profile {
+  background: var(--card);
+  box-shadow: var(--shadow);
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  margin-bottom: 4rem;
+}
+
+.chef-profile > img {
+  height: 100%;
+  min-height: 360px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.chef-profile-content {
+  align-self: center;
+  padding: 3rem;
+}
+
+.chef-profile-content h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+.chef-profile-content > p:last-child {
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.chef-dishes h2 {
+  margin-bottom: 0;
+}
+
+@media (max-width: 800px) {
+  .chef-profile {
+    grid-template-columns: 1fr;
+  }
+
+  .chef-profile > img {
+    max-height: 420px;
+    min-height: 280px;
+  }
+
+  .chef-profile-content {
+    padding: 2rem;
+  }
+}
