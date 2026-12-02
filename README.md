@@ -97,6 +97,7 @@ PORT=3333
 MONGODB_URI=<URL_DE_CONEXION>
 DB_NAME=AH20232CP1
 JWT_SECRET=<SECRETO_ALEATORIO_LARGO>
+CORS_ORIGIN=http://localhost:5173
 ```
 
 Iniciar la API:
@@ -115,7 +116,31 @@ pnpm install
 pnpm dev
 ```
 
-Vite sirve la aplicación y redirige `/api` al backend en `http://localhost:3333`.
+Vite sirve la aplicación y redirige `/api` al backend en `http://localhost:3333`. Para desarrollo local, dejar `VITE_API_URL` vacío (ver `frontend/.env.example`).
+
+## Despliegue en Render
+
+Si frontend y backend están en servicios separados, configurar:
+
+### Backend (Web Service)
+
+- **Root Directory:** `backend`
+- **Build Command:** `pnpm install --frozen-lockfile`
+- **Start Command:** `pnpm start`
+- **Environment Variables:**
+  - `MONGODB_URI`: URL de conexión de MongoDB Atlas.
+  - `DB_NAME`: nombre de la base de datos.
+  - `JWT_SECRET`: secreto aleatorio largo.
+  - `CORS_ORIGIN`: origen del frontend, sin barra final. Para este despliegue: `https://sabores-ah-final.onrender.com`.
+
+### Frontend (Static Site)
+
+- **Root Directory:** `frontend`
+- **Build Command:** `pnpm install --frozen-lockfile && pnpm build`
+- **Publish Directory:** `dist`
+- **Environment Variable:** `VITE_API_URL=https://backend-0i54.onrender.com` (solo el origen del backend, sin `/api` ni barra final).
+
+Las variables `VITE_*` se incorporan durante el build, por lo que hay que volver a desplegar el frontend después de cambiarlas. Si Render asigna otros dominios, actualizar `VITE_API_URL` y `CORS_ORIGIN` para que coincidan.
 
 ## Primer superadmin
 
